@@ -1,0 +1,81 @@
+.services-section {
+  padding: 38px 0;
+}
+
+.section-heading {
+  max-width: 620px;
+  margin-bottom: 22px;
+}
+
+.section-heading h2 {
+  margin: 10px 0 0;
+  color: var(--dark);
+  font-family: "Cormorant Garamond", serif;
+  font-size: clamp(2.6rem, 12vw, 4.6rem);
+  line-height: 0.9;
+  letter-spacing: -0.06em;
+}
+
+.section-heading p {
+  margin: 16px 0 0;
+  color: var(--muted);
+  line-height: 1.65;
+}
+
+.services-grid {
+  display: grid;
+  gap: 12px;
+}
+
+.service-card {
+  position: relative;
+  overflow: hidden;
+  padding: 18px;
+  border: 1px solid var(--border);
+  border-radius: 26px;
+  background:
+    radial-gradient(circle at top left, rgba(217, 166, 160, 0.18), transparent 12rem),
+    rgba(255, 250, 243, 0.72);
+  box-shadow: 0 18px 50px rgba(36, 27, 20, 0.08);
+}
+
+.service-card::after {
+  content: "";
+  position: absolute;
+  right: -44px;
+  bottom: -46px;
+  width: 120px;
+  height: 120px;
+  border-radius: 999px;
+  background: rgba(176, 138, 87, 0.12);
+}
+
+.service-card > * {
+  position: relative;
+  z-index: 1;
+}
+
+.service-icon {
+  display: grid;
+  place-items: center;
+  width: 42px;
+  height: 42px;
+  margin-bottom: 18px;
+  border-radius: 15px;
+  background: var(--dark);
+  color: var(--cream);
+}
+
+.service-card h3 {
+  margin: 0;
+  color: var(--dark);
+  font-size: 1.1rem;
+  letter-spacing: -0.04em;
+}
+
+.service-card p {
+  margin: 9px 0 0;
+  color: var(--muted);
+  font-size: 0.92rem;
+  line-height: 1.6;
+}

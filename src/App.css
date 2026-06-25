@@ -1,0 +1,48 @@
+.preview-shell {
+  min-height: 100vh;
+  padding-bottom: 86px;
+}
+
+.preview-content {
+  width: min(980px, calc(100% - 28px));
+  margin: 0 auto;
+  padding: 18px 0 52px;
+}
+
+.preview-page {
+  min-height: 100vh;
+  padding-bottom: 92px;
+}
+
+.section-block {
+  padding: 48px 0;
+}
+
+.hero-section,
+.intro-section,
+.services-section,
+.products-section,
+.contact-section {
+  width: min(100% - 32px, 980px);
+  margin-inline: auto;
+}
+
+@media (max-width: 430px) {
+  .hero-section,
+  .intro-section,
+  .services-section,
+  .products-section,
+  .contact-section {
+    width: min(100% - 24px, 980px);
+  }
+}
+
+@media (min-width: 820px) {
+  .preview-content {
+    padding-top: 26px;
+  }
+
+  .section-block {
+    padding: 70px 0;
+  }
+}

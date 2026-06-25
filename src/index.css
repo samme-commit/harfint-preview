@@ -1,0 +1,56 @@
+@import url("https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Inter:wght@400;500;600;700;800;900&display=swap");
+
+:root {
+  --bg: #f8f3ec;
+  --bg-soft: #efe3d6;
+  --cream: #fffaf3;
+  --dark: #17120f;
+  --text: #211b17;
+  --muted: #766b62;
+  --border: rgba(33, 27, 23, 0.12);
+
+  --brown: #7a5437;
+  --gold: #b08a57;
+  --rose: #d9a6a0;
+  --green: #66735b;
+
+  font-family: "Inter", system-ui, sans-serif;
+  color: var(--text);
+  background: var(--bg);
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+html,
+body {
+  overflow-x: hidden;
+}
+
+body {
+  margin: 0;
+  min-width: 320px;
+  min-height: 100vh;
+  background:
+    radial-gradient(circle at 10% 0%, rgba(217, 166, 160, 0.28), transparent 28rem),
+    radial-gradient(circle at 90% 14%, rgba(176, 138, 87, 0.16), transparent 30rem),
+    var(--bg);
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+button {
+  font: inherit;
+}

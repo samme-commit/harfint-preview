@@ -1,0 +1,44 @@
+.sticky-booking {
+  position: fixed;
+  left: 12px;
+  right: 12px;
+  bottom: 12px;
+  z-index: 30;
+  display: grid;
+  grid-template-columns: 1fr auto;
+  gap: 8px;
+  padding: 8px;
+  border: 1px solid var(--border);
+  border-radius: 999px;
+  background: rgba(255, 250, 243, 0.84);
+  box-shadow: 0 18px 60px rgba(36, 27, 20, 0.18);
+  backdrop-filter: blur(20px);
+}
+
+.sticky-booking a {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 9px;
+  min-height: 44px;
+  border-radius: 999px;
+  font-size: 0.86rem;
+  font-weight: 900;
+}
+
+.sticky-primary {
+  background: var(--dark);
+  color: var(--cream);
+}
+
+.sticky-secondary {
+  padding: 0 14px;
+  background: rgba(31, 26, 23, 0.07);
+  color: var(--dark);
+}
+
+@media (min-width: 760px) {
+  .sticky-booking {
+    display: none;
+  }
+}

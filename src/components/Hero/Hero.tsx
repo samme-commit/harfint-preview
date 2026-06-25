@@ -19,7 +19,7 @@ export function Hero() {
         <h1>Välkommen till Hårfint.</h1>
 
         <p>
-          En personlig frisörsalong i Piteå där bokning, kontakt och salongsinformation är enkelt att hitta — direkt från mobilen.
+          En personlig frisörsalong i Piteå där bokning, kontakt och salongsinformation är enkelt att hitta - direkt från mobilen.
 
           Hos Elin, Amanda och Karin får du en lugn stund i salongen, personlig service och hårvård med fokus på att du ska känna dig nöjd.
         </p>
